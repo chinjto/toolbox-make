@@ -1,8 +1,18 @@
 # Changelog
 
+## v1.5.0
+
+- No changes
+
+## v1.4.2
+
+- feat(deploy): Add exclude option on angular deploy
+- chore(changelog): Publish v1.4.2
+
 ## v1.4.1
 
 - fix(angular): Add customisation for deploy goal
+- chore(changelog): Publish v1.4.1
 
 ## v1.4.0
 
